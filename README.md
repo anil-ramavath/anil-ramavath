@@ -24,7 +24,7 @@
 - 📜 **4x Cloud Certified:** Microsoft Certified: DevOps Engineer Expert (**AZ-400**), AWS Certified Solutions Architect – Associate (**SAA-C03**), Azure Administrator (**AZ-104**), Azure Fundamentals (**AZ-900**)
 - 🌱 Currently building end-to-end **EKS DevSecOps pipelines** and **GitOps platforms with Argo CD**
 - 💬 Ask me about **Terraform, Kubernetes (EKS/AKS), Jenkins, Trivy, SonarQube, AWS, and Azure**
-- 📫 Reach me at **anil.ramavath.uae@gmail.com**
+- 📫 Reach me at **anil.ramavath.in@gmail.com**
 
 <br clear="right"/>
 
